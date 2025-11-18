@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca Virtual</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+     <header>
+        <nav>
+            <ul class="menu">
+                <li><a href="#">romance</a></li>
+                <li><a href="#">terror</a></li>
+                <li><a href="#">comedia</a></li>
+            </ul>
+        </nav>
+
+    </header>
+    <main>
+<h1>Biblioteca Virtual</h1>
+
+{% for row in rows %}
+    <h2>{{ row.titulo }}</h2>
+    <p><strong>Autor:</strong> {{ row.autor }}</p>
+    <p><strong>Año:</strong> {{ row.anio }}</p>
+
+    <p><strong>Categoría:</strong> {{ row.categoria }}</p>
+
+    <img src="{{ url_for('static', filename='imagenes/' + row.imagen) }}" 
+         alt="Imagen del libro" width="200">
+
+    <p><strong>Persona asignada:</strong> {{ row.nombre }} {{ row.apellido }}</p>
+    <p><strong>DNI:</strong> {{ row.dni }}</p>
+
+    <hr>
+    {% endfor %}
+    <footer>
+             <ul class="menu">  
+                <li><a href="#">romance</a></li>
+                <li><a href="#">terror</a></li>
+                <li><a href="#">comedia</a></li>
+    </footer>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+.menu {display:flex;
+    flex-direction:column;
+    justify-content:flex-start;}
+
+/*row es para que se muestre en fila y column es para q se muestre claramente en columna, center es para que se ponga en el medio y space round para los lados*/
+.menu li{list-style:none;}
+.menu li a{text-decoration:none;
+            color:rgb(10, 57, 6);}
+.menu li a:hover{color:black;} /*el hover es para cuando pasas por arriba de la palabra con el mouse    */
+
+.cost{
+    display: flex;
+    flex-direction: row;
+}
+
+img{
+    width: 250px;
+    height: 250px;
+}
+
+.centro{
+    text-align: center;
+}
+
+
+p{
+    font-size: 20px;
+        text-decoration:none;
+            color:rgb(78, 98, 6)
+
+}
+
+
+h1{
+    font-size: 60px;
+     text-decoration:none;
+         text-align: center;
+            color:rgb(14, 167, 0)
+}
+h2{
+    font-size: 25px;
+     text-decoration:none;
+            color:rgb(2, 53, 2)
+}
